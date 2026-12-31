@@ -16,10 +16,10 @@ let timeZone = TimeZone(identifier: "Asia/Kolkata")!      // decides when a new 
 let width = 1179          // your iPhone's screen size in pixels
 let height = 2556
 let background = rgb(0x1A1A1A)
-let pastDay = rgb(0xF2F2F2)
-let today = rgb(0xEE6B3A)
-let futureDay = rgb(0x3F3F3F)
-let label = rgb(0x868686)
+let pastDay = rgb(0xFFFFFF)
+let today = rgb(0xFF6B35)
+let futureDay = rgb(0x555555)
+let label = rgb(0x9A9A9A)
 
 // Distances below are for a 1179 px wide screen and scale with `width`. The grid sits on
 // whole pixels so that every dot is identical: sharper, and much smaller files.
